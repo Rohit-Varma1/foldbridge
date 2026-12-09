@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">FoldBridge</string>
+    <string name="transport_channel_name">FoldBridge connection</string>
+    <string name="transport_notification_title">FoldBridge is ready</string>
+    <string name="transport_notification_stop">Stop</string>
+    <string name="accessibility_service_label">FoldBridge pointer control</string>
+    <string name="accessibility_service_description">Shows the FoldBridge pointer, performs mouse and navigation gestures, and reads the current selection only when you explicitly copy text. FoldBridge does not log or continuously monitor screen content.</string>
+    <string name="input_method_label">FoldBridge keyboard</string>
+</resources>

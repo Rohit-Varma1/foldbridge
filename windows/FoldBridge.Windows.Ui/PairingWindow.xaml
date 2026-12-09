@@ -1,0 +1,45 @@
+<Window
+    x:Class="FoldBridge.Windows.Ui.PairingWindow"
+    x:ClassModifier="internal"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="Pair a phone over Wi-Fi"
+    Width="500"
+    Background="{StaticResource Background}"
+    FontFamily="{StaticResource UiFont}"
+    Foreground="{StaticResource Text}"
+    ResizeMode="NoResize"
+    ShowInTaskbar="False"
+    SizeToContent="Height"
+    UseLayoutRounding="True"
+    WindowStartupLocation="CenterOwner">
+    <StackPanel Margin="26,22,26,22">
+        <Grid Margin="0,0,0,16">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <Border Width="40" Height="40" Margin="0,0,12,0" Background="{StaticResource AccentSoft}" CornerRadius="12">
+                <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" FontFamily="Segoe MDL2 Assets" FontSize="17" Foreground="{StaticResource Accent}" Text="&#xE701;" />
+            </Border>
+            <StackPanel Grid.Column="1">
+                <TextBlock FontSize="18" FontWeight="Bold" Text="Pair a phone over Wi-Fi" />
+                <TextBlock Style="{StaticResource Caption}" Text="One-time pairing. The code is used once and never saved or logged." />
+            </StackPanel>
+        </Grid>
+
+        <StackPanel x:Name="Steps" Margin="0,0,0,14" />
+
+        <TextBlock Style="{StaticResource FieldLabel}" Text="Pairing address" />
+        <TextBox x:Name="AddressBox" Margin="0,0,0,12" Style="{StaticResource DarkTextBox}" Tag="192.168.1.20:41731" />
+        <TextBlock Style="{StaticResource FieldLabel}" Text="Six-digit code" />
+        <PasswordBox x:Name="CodeBox" Margin="0,0,0,14" MaxLength="6" PasswordChar="●" Style="{StaticResource DarkPasswordBox}" />
+
+        <TextBlock x:Name="StatusText" Margin="0,0,0,14" Style="{StaticResource Caption}" Visibility="Collapsed" />
+
+        <StackPanel HorizontalAlignment="Right" Orientation="Horizontal">
+            <Button x:Name="CancelButton" Margin="0,0,8,0" Content="Cancel" IsCancel="True" Style="{StaticResource QuietButton}" />
+            <Button x:Name="PairButton" Content="Pair" IsDefault="True" Style="{StaticResource GradientButton}" />
+        </StackPanel>
+    </StackPanel>
+</Window>

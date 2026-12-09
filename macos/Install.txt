@@ -1,0 +1,26 @@
+FoldBridge for Mac
+
+Requires macOS 15 or later. The arm64 download is for Apple Silicon Macs.
+Use it with the FoldBridge Android app 0.10.32-dev (protocol 0.10.25-dev).
+
+1. Quit FoldBridge from its menu-bar icon if it is already running.
+2. Drag FoldBridge into Applications.
+3. Open the installed FoldBridge app, then eject this disk image.
+4. When macOS asks, allow FoldBridge in System Settings > Privacy &
+   Security > Accessibility. FoldBridge connects on its own once allowed.
+5. Open FoldBridge on the phone and start it. Choose your phone and its
+   position from the FoldBridge menu-bar icon.
+
+Push the pointer off the Mac edge that shows the "Phone" hint to control the
+phone, and cross back the same way. Control+Option+Q stops FoldBridge
+immediately from either side.
+
+Updates keep your settings and the Accessibility permission, because every
+build is signed with the same FoldBridge development certificate.
+
+This development build uses a local signing certificate and is not Apple
+notarized. macOS may require explicit approval before opening it. No system
+security settings are changed by this installer.
+
+Release notes and checksums:
+https://rohit-downloads.pages.dev/foldbridge-release-notes

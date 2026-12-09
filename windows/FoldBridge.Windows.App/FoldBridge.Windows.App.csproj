@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <UseWPF>true</UseWPF>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <AssemblyName>FoldBridge-Windows</AssemblyName>
+    <RootNamespace>FoldBridge.Windows.App</RootNamespace>
+    <Version>0.10.45-dev</Version>
+    <Product>FoldBridge</Product>
+    <ApplicationIcon>Assets/FoldBridge.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference
+      Include="../FoldBridge.Windows/FoldBridge.Windows.csproj"
+      AdditionalProperties="OutputType=Library" />
+    <ProjectReference Include="../FoldBridge.Windows.Ui/FoldBridge.Windows.Ui.csproj" />
+    <EmbeddedResource Include="Assets/FoldBridge-icon-256.png" />
+  </ItemGroup>
+
+</Project>

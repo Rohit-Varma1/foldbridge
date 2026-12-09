@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <AssemblyName>FoldBridge.Windows.Ui</AssemblyName>
+    <RootNamespace>FoldBridge.Windows.Ui</RootNamespace>
+    <Version>0.10.45-dev</Version>
+    <Product>FoldBridge</Product>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference
+      Include="../FoldBridge.Windows/FoldBridge.Windows.csproj"
+      AdditionalProperties="OutputType=Library" />
+    <InternalsVisibleTo Include="FoldBridge-Windows" />
+    <EmbeddedResource Include="../FoldBridge.Windows.App/Assets/FoldBridge-icon-256.png" LogicalName="FoldBridge.Windows.Ui.Logo.png" />
+  </ItemGroup>
+
+</Project>

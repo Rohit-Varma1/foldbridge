@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<input-method xmlns:android="http://schemas.android.com/apk/res/android"
+    android:settingsActivity="com.rohitvarma.foldbridge.MainActivity"
+    android:supportsSwitchingToNextInputMethod="false">
+    <!-- This keyboard draws nothing, so the keyboard switcher must never rotate onto it. An
+         auxiliary keyboard, like voice typing, is left out of that rotation. -->
+    <subtype
+        android:imeSubtypeMode="keyboard"
+        android:isAuxiliary="true"
+        android:label="@string/input_method_label" />
+</input-method>

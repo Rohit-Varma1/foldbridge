@@ -1,0 +1,26 @@
+*.iml
+*.user
+*.suo
+.DS_Store
+.gradle/
+.idea/
+.kotlin/
+.vs/
+**/bin/
+**/obj/
+**/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+local.properties
+
+# Private signing material must never enter Git.
+*.keystore
+*.jks
+__pycache__/
+
+# Mac companion build output
+macos/.build/
+macos/dist/
+macos/.swiftpm/
